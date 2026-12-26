@@ -44,7 +44,7 @@ ascii_banner = r"""
 
 def get_ipinfo_data(ip):
     try:
-        print("\nDelving Im searching where you are...")
+        print("\n Im searching where you are...")
         response = requests.get(f"https://ipinfo.io/{ip}/json")
         response.raise_for_status()
         data = response.json()
