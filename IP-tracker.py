@@ -44,7 +44,7 @@ ascii_banner = r"""
 
 def get_ipinfo_data(ip):
     try:
-        print("\nDelving through the vast internet stratosphere to locate the IP...")
+        print("\nDelving Im searching where you are...")
         response = requests.get(f"https://ipinfo.io/{ip}/json")
         response.raise_for_status()
         data = response.json()
@@ -71,12 +71,12 @@ def display_result(result):
 def main():
     width = get_terminal_width()
     red_banner = Fore.RED + center_text(wrap_banner_lines(ascii_banner, width), width)
-    credit = Fore.RED + center_text("Made by someone but it wasnt me, for Education purpose only", width)
+    credit = Fore.RED + center_text("Made by someone that it wasnt me, for Education purpose only", width)
 
     print(red_banner)
     print(credit + "\n")
 
-    ip = input("Enter IP address to geo-locate: ").strip()
+    ip = input("Enter IP address: ").strip()
     result = get_ipinfo_data(ip)
     display_result(result)
 
