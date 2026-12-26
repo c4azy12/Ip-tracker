@@ -4,7 +4,7 @@ Plus im just teaching you guys as a new knowledge in CyberSecurity purpose only
 
 This is how to use it.
 
-step 1: git clone https://github.com/c4azy12/Ip-tracker.git
+step 1: git clone ( this project url )
 
 step 2: cd Ip-tracker
 
